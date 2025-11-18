@@ -1,0 +1,159 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+*.whl
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Python dependency directories
+__pypackages__/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Credentials, keys and secrets
+.env.local
+.env.* 
+credentials.json
+client_secret.json
+*.pem
+*.key
+
+# Generated files
+*.pot
+*.mo
+
+# Misc
+coverage.xml
+htmlcov/
+node_modules/
+dist/
+```// filepath: d:\Coding_Stuff\StromsoftTech\youtube-comment-sentiment-analyzer\.gitignore
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+*.whl
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Python dependency directories
+__pypackages__/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Credentials, keys and secrets
+.env.local
+.env.* 
+credentials.json
+client_secret.json
+*.pem
+*.key
+
+# Generated files
+*.pot
+*.mo
+
+# Misc
+coverage.xml
+htmlcov/
+node_modules/
+dist/
