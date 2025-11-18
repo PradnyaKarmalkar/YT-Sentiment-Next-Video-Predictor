@@ -1,3 +1,5 @@
+**YouTube Comment Sentiment Analyses with Next Video Analyzer.**
+
 1. Introduction
 1.1 Background and Context
 With the exponential growth of online video content, platforms like YouTube have become major sources of entertainment, education, and news.
